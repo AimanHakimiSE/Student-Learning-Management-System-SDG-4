@@ -38,6 +38,16 @@ This project is developed based on SDG 4: Quality Education. It is a Java-based 
 ## SDG Alignment
 This system supports SDG 4 by improving educational management through digital tools.
 
+## System Preview
+### Login Page
+![Login](Login.png)
+
+### Dashboard
+![Dashboard](Dashboard.png)
+
+### Data Table
+![Table](Table.png)
+
 ## Contributors
 - Muhd Aiman Hakimi Bin Khairul Hafti
 - Kristy Jade Luther
